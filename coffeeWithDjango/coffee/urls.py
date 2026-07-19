@@ -1,8 +1,6 @@
-from django.contrib import admin
 from django.urls import path
-from . import views
+from django.views.generic import TemplateView
 
 urlpatterns = [
-    path('', views.all_coffee, name='all_coffee'),
-    
+    path('', TemplateView.as_view(template_name='coffee/all_coffee.html'), name='all_coffee'),
 ]

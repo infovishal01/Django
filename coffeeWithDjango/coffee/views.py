@@ -1,5 +1,2 @@
-from django.shortcuts import render
-
-# Create your views here.
-def all_coffee(request):
-    return render(request, 'coffee/all_coffee.html') 
+# The all_coffee page is served directly by django.views.generic.TemplateView
+# from coffee/urls.py, so no view function is needed here.
