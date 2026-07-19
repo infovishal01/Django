@@ -1,13 +1,7 @@
-{% load static %}   {# Load the static template tag library #}
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Coffee with Django</title>
-    <link rel="stylesheet" href="{% static 'style.css' %}"> {# template engine will replace this with the correct URL for the static file #}
-</head>
-<body>
+{% extends "layout.html" %}
+
+{% block title %}Coffee with Django{% endblock %}
+
+{% block content %}
     <h1>Coffee with Django</h1>
-</body>
-</html>
+{% endblock %}

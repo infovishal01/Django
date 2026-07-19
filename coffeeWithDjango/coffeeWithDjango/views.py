@@ -1,14 +1,3 @@
-from django.http import HttpResponse
-from django.shortcuts import render
-
-def home(request):
-    # return HttpResponse("Hello, World!")
-    return render(request, "website/index.html")
-
-def about(request):
-    #return HttpResponse("Hello, World!. This is the about page.")
-    return render(request, "website/about.html")
-
-def contact(request):
-    #return HttpResponse("Hello, World!. This is the contact page.")
-    return render(request, "website/contact.html")
+# Static pages (home, about, contact) are served directly by
+# django.views.generic.TemplateView from coffeeWithDjango/urls.py, so no
+# per-page view functions are needed here.
